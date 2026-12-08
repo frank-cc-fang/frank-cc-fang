@@ -12,6 +12,6 @@ Sophomore in Computer Science. Learning Python, C, and web development. Looking 
 
 ## 📌 Projects 專案
 - 🎮 [Web Game 網頁小遊戲](連結) — 製作中 / In progress
-- [AI-for-self](連結) — 在終端機使用 AI 的小工具 / A CLI tool to chat with AI
+- [AI-for-self](連結) — 在終端機使用 AI 的小程式 / A CLI tool to chat with AI
 
 
