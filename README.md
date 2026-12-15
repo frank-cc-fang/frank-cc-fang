@@ -11,7 +11,7 @@ Sophomore in Computer Science. Learning Python, C, and web development. Looking 
 - Git / GitHub（學習中 / learning）
 
 ## 📌 Projects 專案
-- 🎮 [Web Game 網頁小遊戲](連結[https://frank-cc-fang.github.io/dungeon-explorer/]) — Dungeon Explorer｜地城探索
+- 🎮 [Web Game 網頁小遊戲](https://frank-cc-fang.github.io/dungeon-explorer/) — Dungeon Explorer｜地城探索
 - [AI-for-self](連結) — 在終端機使用 AI 的小程式 / A CLI tool to chat with AI
 
 ## 📫 Contact 聯絡
