@@ -12,7 +12,7 @@ Sophomore in Computer Science. Learning Python, C, and web development. Looking 
 
 ## 📌 Projects 專案
 - 🎮 [Web Game 網頁小遊戲](https://frank-cc-fang.github.io/dungeon-explorer/) — Dungeon Explorer｜地城探索
-- [AI-for-self](連結) — 在終端機使用 AI 的小程式 / A CLI tool to chat with AI
+- [AI-for-self](https://github.com/frank-cc-fang/AI-for-self.git) — 在終端機使用 AI 的小程式 / A CLI tool to chat with AI
 
 ## 📫 Contact 聯絡
 - Email: [jlgpcboy30@gmail.com]
